@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Today Foils — aluminium foil enquiries, Delhi NCR office.">
+  <title>Contact | Today Foils Pvt Ltd</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar"><div class="container"><div class="topbar__contact" style="margin-left:auto;">
+    <a href="tel:+919311020868"><i class="fa-solid fa-phone"></i>+91 93110-20868</a>
+    <a href="mailto:todayfoils@gmail.com"><i class="fa-solid fa-envelope"></i>todayfoils@gmail.com</a>
+  </div></div></header>
+  <nav class="navbar"><div class="container nav-inner">
+    <div class="logo"><a href="../index.html"><span class="logo__mark">TF</span>Today <span>Foils</span></a></div>
+    <button class="nav-toggle" type="button" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+    <button class="nav-close" type="button" aria-label="Close menu"><i class="fas fa-times"></i></button>
+    <ul class="menu-list">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../About Page/index.html">About</a></li>
+      <li><a href="../Products Page/index.html">Products</a></li>
+      <li><a href="index.html" class="active">Contact</a></li>
+      <li><a href="../Contact Us Form/index.html" class="nav-cta">Get Quote</a></li>
+    </ul>
+  </div></nav>
+  <main class="page-offset">
+    <header class="page-hero page-hero--contact">
+      <div class="container">
+        <nav class="breadcrumb"><a href="../index.html">Home</a> / Contact</nav>
+        <h1>Contact Us</h1>
+        <p>Industrial enquiries &amp; partnerships</p>
+      </div>
+    </header>
+    <section class="section section--light">
+      <div class="container contact-layout contact-split reveal">
+        <div class="form-panel form-card">
+          <h2 style="font-family:var(--font-display);font-size:1.35rem;font-weight:700;margin-bottom:1.25rem;">Send Message</h2>
+          <form action="../sendmail.php" method="post" data-validate novalidate>
+            <div class="form-group"><label for="fname">Name</label><input type="text" id="fname" name="name" required autocomplete="name"></div>
+            <div class="form-row form-row--2">
+              <div class="form-group"><label for="phone">Phone</label><input type="tel" id="phone" name="mobile" autocomplete="tel"></div>
+              <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" required autocomplete="email"></div>
+            </div>
+            <div class="form-group"><label for="subject">Message</label><textarea id="subject" name="message" required></textarea></div>
+            <div class="form-actions"><button type="submit" class="form-submit">Submit</button></div>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+        <div class="info-box info-panel">
+          <h3>Reach Us</h3>
+          <div class="info-item"><i class="fa-solid fa-envelope"></i><a href="mailto:todayfoils@gmail.com">todayfoils@gmail.com</a></div>
+          <div class="info-item"><i class="fa-solid fa-phone"></i><a href="tel:+919311020868">+91 93110-20868</a></div>
+          <div class="info-item"><i class="fa-solid fa-location-dot"></i><span>B-4, GK Commercial Complex, Okhla, New Delhi-110025</span></div>
+          <h3 style="margin-top:2rem;">Director</h3>
+          <div class="info-item"><i class="fa-solid fa-user"></i><span>Salahuddin Siddiqui</span></div>
+        </div>
+      </div>
+      <div class="container map-wrap reveal">
+        <iframe title="Today Foils on Google Maps" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d619.47!2d77.288!3d28.562!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce549e9506813%3A0x62dc75df24e87fa8!2sToday%20Foils%20Pvt%20Ltd!5e0!3m2!1sen!2sin" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="footer-main"><div class="container footer-bottom"><span>© 2025 Today Foils</span></div></div></footer>
+  <script src="../assets/js/main.js"></script>
+  <script>
+    const p = new URLSearchParams(location.search);
+    const s = document.querySelector('.form-status');
+    if (s && p.get('sent') === '1') { s.textContent = 'Message sent successfully.'; s.className = 'form-status show success'; }
+  </script>
+</body>
+</html>

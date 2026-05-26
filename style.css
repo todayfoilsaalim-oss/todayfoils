@@ -1,0 +1,26 @@
+@import url('assets/css/main.css');
+
+.hero--home {
+  background-image: url('https://images.unsplash.com/photo-1565194770115-faa22f10df30?w=1920&q=85');
+}
+
+.split__visual--about {
+  background-image: url('https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=1200&q=80');
+}
+
+.showcase-card--1 .showcase-card__bg { background-image: url('https://5.imimg.com/data5/SELLER/Default/2023/4/298819306/NY/GX/MI/4549786/aluminium-blister-foil-500x500.jpg'); }
+.showcase-card--2 .showcase-card__bg { background-image: url('https://5.imimg.com/data5/SELLER/Default/2022/9/QX/SX/YO/4549786/alumimium-foil-018x295-mm-500x500.jpg'); }
+.showcase-card--3 .showcase-card__bg { background-image: url('https://5.imimg.com/data5/SELLER/Default/2021/4/QM/RK/XK/9708287/butter-food-wrapping-paper-500x500.jpg'); }
+
+.project-card__img--1 { background-image: url('https://5.imimg.com/data5/SELLER/Default/2023/4/298819306/NY/GX/MI/4549786/aluminium-blister-foil-500x500.jpg'); }
+.project-card__img--2 { background-image: url('https://5.imimg.com/data5/SELLER/Default/2022/9/IO/BS/VM/4549786/aluminium-strip-foil-rolls-500x500.jpg'); }
+.project-card__img--3 { background-image: url('https://5.imimg.com/data5/SELLER/Default/2023/4/298818679/CL/TI/HX/4549786/plain-butter-paper-roll-500x500.jpg'); }
+
+.cta-band--home {
+  background-image: url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1920&q=80');
+}
+
+.page-hero--about { background-image: url('https://images.unsplash.com/photo-1565194770115-faa22f10df30?w=1920&q=80'); }
+.page-hero--products { background-image: url('https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=1920&q=80'); }
+.page-hero--contact { background-image: url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1920&q=80'); }
+.getstarted-page .page-hero-mini { background-image: url('https://images.unsplash.com/photo-1565194770115-faa22f10df30?w=1920&q=80'); }

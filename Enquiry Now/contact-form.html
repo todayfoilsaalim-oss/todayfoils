@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Enquiry | Today Foils</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body class="enquiry-page">
+  <div class="enquiry-box enquiry-wrapper reveal visible">
+    <a href="../Products Page/index.html" style="display:block;text-align:center;margin-bottom:1rem;color:var(--blue-bright);font-weight:600;"><i class="fa-solid fa-arrow-left"></i> Products</a>
+    <h2>Product Enquiry</h2>
+    <form id="enquiry-form" data-validate novalidate>
+      <label for="name">Name</label><input type="text" id="name" name="name" required>
+      <label for="phone">Phone</label><input type="tel" id="phone" pattern="[0-9]{10}">
+      <label for="email">Email</label><input type="email" id="email" required>
+      <label for="subject">Subject</label><input type="text" id="subject" required>
+      <label for="comments">Message</label><textarea id="comments" rows="4" required></textarea>
+      <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:1rem;">
+        <button type="button" class="btn btn--outline" onclick="gotowhatsapp()"><i class="fab fa-whatsapp"></i> WhatsApp</button>
+        <button type="submit" class="form-submit" style="flex:1;">Submit</button>
+      </div>
+      <p class="form-status" role="status"></p>
+    </form>
+  </div>
+  <script src="index.js"></script>
+  <script>
+    function gotowhatsapp() {
+      const u = 'https://wa.me/919311020868?text=' + encodeURIComponent(
+        'Name: ' + document.getElementById('name').value + '\nPhone: ' + document.getElementById('phone').value +
+        '\nEmail: ' + document.getElementById('email').value + '\nSubject: ' + document.getElementById('subject').value +
+        '\nMessage: ' + document.getElementById('comments').value
+      );
+      window.open(u, '_blank');
+    }
+  </script>
+</body>
+</html>

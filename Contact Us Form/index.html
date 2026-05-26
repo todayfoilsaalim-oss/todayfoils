@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get Quote | Today Foils Pvt Ltd</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="getstarted-page">
+  <header class="topbar"><div class="container"><div class="topbar__contact" style="margin-left:auto;"><a href="tel:+919311020868"><i class="fa-solid fa-phone"></i>+91 93110-20868</a></div></div></header>
+  <nav class="navbar"><div class="container nav-inner">
+    <div class="logo"><a href="../index.html"><span class="logo__mark">TF</span>Today <span>Foils</span></a></div>
+    <button class="nav-toggle" type="button" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+    <button class="nav-close" type="button" aria-label="Close menu"><i class="fas fa-times"></i></button>
+    <ul class="menu-list">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../Products Page/index.html">Products</a></li>
+      <li><a href="index.html" class="nav-cta active">Get Quote</a></li>
+    </ul>
+  </div></nav>
+  <main class="page-offset">
+    <header class="page-hero-mini" aria-labelledby="qt"><h1 id="qt">Request Industrial Quote</h1></header>
+    <section class="section" style="padding-top:0;"><div class="container contact-shell reveal">
+      <aside class="contact-sidebar info-box">
+        <div class="detail"><i class="fas fa-map-marker-alt"></i><div class="topic">Location</div><div class="text">Okhla, New Delhi – 110025</div></div>
+        <div class="detail"><i class="fas fa-phone-alt"></i><div class="topic">Sales</div><div class="text"><a href="tel:+919311020868" style="color:inherit;">+91 93110-20868</a></div></div>
+        <div class="detail"><i class="fas fa-envelope"></i><div class="topic">Email</div><div class="text"><a href="mailto:todayfoils@gmail.com" style="color:inherit;">todayfoils@gmail.com</a></div></div>
+      </aside>
+      <div class="form-panel">
+        <h2 style="font-family:var(--font-display);font-weight:700;margin-bottom:0.5rem;">Project Enquiry</h2>
+        <p style="color:#6b7785;margin-bottom:1.5rem;font-size:0.95rem;">Specify product, gauge, width and MOQ for accurate quotation.</p>
+        <form action="../sendmail.php" method="post" data-validate novalidate>
+          <div class="form-group"><label for="fname">Name</label><input type="text" id="fname" name="name" required></div>
+          <div class="form-row form-row--2">
+            <div class="form-group"><label for="number">Phone</label><input type="tel" id="number" name="mobile"></div>
+            <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" required></div>
+          </div>
+          <div class="form-group"><label for="textarea">Requirements</label><textarea id="textarea" name="message" required></textarea></div>
+          <div class="form-actions"><button type="submit" class="form-submit">Send Enquiry</button></div>
+          <p class="form-status" role="status"></p>
+        </form>
+      </div>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="footer-main"><div class="container footer-bottom"><span>© 2025 <a href="../index.html">Today Foils</a></span></div></div></footer>
+  <script src="../assets/js/main.js"></script>
+  <script>
+    const p = new URLSearchParams(location.search);
+    const s = document.querySelector('.form-status');
+    if (s && p.get('sent') === '1') { s.textContent = 'Quote request received.'; s.className = 'form-status show success'; }
+  </script>
+</body>
+</html>
